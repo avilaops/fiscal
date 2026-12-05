@@ -13,3 +13,6 @@ Protótipo frontend. Não há backend, autenticação, integração governamenta
 
 ## v0.2 — Workspace
 Controle de colunas persistente, densidade, ordenação, edição e exclusão de registros locais, laboratório de comparação manual de tributos, exportação de minutas internas e histórico local de atividades. A atividade local não constitui trilha de auditoria inviolável. Não há transmissão oficial de requerimentos.
+
+## v0.3 — Ferramentas especializadas
+Todos os 15 módulos receberam ferramentas próprias: mapa de navegação, leitura local XML NF-e/CT-e com deduplicação por chave, editor experimental de regras, comparação em lote, triagem de recuperação, simulador manual de importação, validação de formato NCM, conferência aritmética AFRMM, checklist de requerimentos, biblioteca de fontes, controles de compliance, inventário de conectores, desenho de workflows, validação de JSON e exportação de configurações. Nenhuma ferramenta certifica documentos, determina enquadramento legal ou transmite informações ao governo. Use apenas dados sintéticos. O estado local não é um banco de produção.

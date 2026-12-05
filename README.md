@@ -16,3 +16,6 @@ Controle de colunas persistente, densidade, ordenação, edição e exclusão de
 
 ## v0.3 — Ferramentas especializadas
 Todos os 15 módulos receberam ferramentas próprias: mapa de navegação, leitura local XML NF-e/CT-e com deduplicação por chave, editor experimental de regras, comparação em lote, triagem de recuperação, simulador manual de importação, validação de formato NCM, conferência aritmética AFRMM, checklist de requerimentos, biblioteca de fontes, controles de compliance, inventário de conectores, desenho de workflows, validação de JSON e exportação de configurações. Nenhuma ferramenta certifica documentos, determina enquadramento legal ou transmite informações ao governo. Use apenas dados sintéticos. O estado local não é um banco de produção.
+
+## v0.4 — Validação e testes
+Núcleo compartilhado `assets/js/core.js`, validação de estrutura, deduplicação, proteção de importação JSON contra troca de rota, limites de arquivo e testes unitários. Abra `tests/core.html` para reproduzir os 13 testes sem instalar dependências. Testes de integração no navegador ainda pendentes. Não utilizar dados reais.

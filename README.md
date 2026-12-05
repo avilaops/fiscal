@@ -19,3 +19,6 @@ Todos os 15 módulos receberam ferramentas próprias: mapa de navegação, leitu
 
 ## v0.4 — Validação e testes
 Núcleo compartilhado `assets/js/core.js`, validação de estrutura, deduplicação, proteção de importação JSON contra troca de rota, limites de arquivo e testes unitários. Abra `tests/core.html` para reproduzir os 13 testes sem instalar dependências. Testes de integração no navegador ainda pendentes. Não utilizar dados reais.
+
+## v0.5 — Laboratórios
+Análise estrutural de SPED TXT, execução aritmética de regras experimentais com vigência inicial, prévia de workflows e busca de módulos. Abra `tests/lab.html` para reproduzir os dez testes adicionais. Não substitui o PVA, não verifica leiautes oficiais, não apura tributos legalmente e não executa workflows externos. A validação de interface completa permanece pendente.

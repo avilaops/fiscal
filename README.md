@@ -22,3 +22,6 @@ Núcleo compartilhado `assets/js/core.js`, validação de estrutura, deduplicaç
 
 ## v0.5 — Laboratórios
 Análise estrutural de SPED TXT, execução aritmética de regras experimentais com vigência inicial, prévia de workflows e busca de módulos. Abra `tests/lab.html` para reproduzir os dez testes adicionais. Não substitui o PVA, não verifica leiautes oficiais, não apura tributos legalmente e não executa workflows externos. A validação de interface completa permanece pendente.
+
+## v0.6 — Operações internas
+Laboratório DI/DUIMP com JSON próprio (não oficial), conciliação por referência e gestão local de dossiês. Testes em `tests/ops.html`. Contratos preliminares em `docs/api-contracts.md`; não existem endpoints ativos. Dados sintéticos exclusivamente.

@@ -10,3 +10,6 @@ Abra `index.html` no navegador ou sirva a pasta via servidor HTTP estático.
 
 ## Limites
 Protótipo frontend. Não há backend, autenticação, integração governamental, validação jurídica ou motor tributário real. Não inserir dados fiscais confidenciais no laboratório. O repositório é público; não versionar certificados, credenciais ou documentos reais.
+
+## v0.2 — Workspace
+Controle de colunas persistente, densidade, ordenação, edição e exclusão de registros locais, laboratório de comparação manual de tributos, exportação de minutas internas e histórico local de atividades. A atividade local não constitui trilha de auditoria inviolável. Não há transmissão oficial de requerimentos.

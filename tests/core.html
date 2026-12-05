@@ -1,0 +1,17 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Avila Fiscal | Testes</title><script src="../assets/js/core.js"></script><body><h1>Testes do núcleo</h1><p id="summary"></p><ol id="results"></ol><script>
+const C=AvilaCore;
+const tests=[
+['Linhas válidas',()=>C.validRows([['A',1]],2)],
+['Largura inválida',()=>!C.validRows([['A']],2)],
+['Objeto rejeitado',()=>!C.validRows([['A',{}]],2)],
+['Infinito rejeitado',()=>!C.validRows([['A',Infinity]],2)],
+['Referência vazia',()=>!C.validRows([[' ',1]],2)],
+['Duplicação por chave',()=>C.mergeRows([['A',1]],[['A',2],['B',3]],true).added===1],
+['Duplicação de linha',()=>C.mergeRows([['A',1]],[['A',1],['A',2]]).duplicates===1],
+['Diferença monetária',()=>C.difference(100.01,90.02)===9.99],
+['NCM',()=>C.ncm('9506.91.00')&&!C.ncm('9506.91')],
+['Rota inválida',()=>C.parseHash('#modulo-99',15)===0],
+['Rota válida',()=>C.parseHash('#modulo-14',15)===14],
+['Limpeza de dados',()=>Object.keys(C.cleanData({1:[['A',1]],2:[[]]},{1:2,2:2})).join()==='1'],
+['Auditoria',()=>C.auditRows([{referencia:'A',recolhido:100,esperado:90}])[0][2]===10]];
+let pass=0;for(const [name,fn] of tests){let ok=false;try{ok=!!fn()}catch{}if(ok)pass++;const li=document.createElement('li');li.textContent=(ok?'OK — ':'FALHA — ')+name;document.getElementById('results').append(li)}document.getElementById('summary').textContent=pass+'/'+tests.length+' aprovados';</script></body></html>
